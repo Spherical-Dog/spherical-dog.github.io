@@ -1,6 +1,6 @@
 # GitHub Pages 入门
 
-GitHub Pages 会把仓库里的静态网页发布为网站。这个个人站采用纯 HTML 和 CSS，主页位于 `/`，三国杀笔记分区位于 `/sgs/`。
+GitHub Pages 会把仓库里的静态网页发布为网站。这个个人站采用纯 HTML 和 CSS，主页位于 `/`，`sgs` 分区位于 `/sgs/`。
 
 ## 1. 找到要改的文件
 
